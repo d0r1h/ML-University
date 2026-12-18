@@ -362,6 +362,7 @@ Machine Learning Open Source University is an IDEA of free-learning of a ML enth
 2. [tensortonic](https://www.tensortonic.com/)
 3. [tensorgym](https://tensorgym.com/)
 4. [leetgpu](https://leetgpu.com/challenges)
+5. [idlemachines](https://idlemachines.co.uk/)
 
 
 
